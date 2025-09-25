@@ -1,7 +1,13 @@
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main() {
-    cout << "Spotify Interactive Program Starting..." << endl;
+    cout << "Welcome to Spotify Assistant!" << endl;
+    string genre;
+    cout << "Enter your favorite music genre: ";
+    getline(cin, genre);
+
+    cout << "You chose: " << genre << endl;
     return 0;
 }
