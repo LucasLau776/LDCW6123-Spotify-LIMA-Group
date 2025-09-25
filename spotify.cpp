@@ -10,6 +10,11 @@ int main() {
     cout << "Enter your favorite music genre (pop/rock/jazz/kpop): ";
     getline(cin, genre);
 
+    if (genre.empty()) {
+        cout << "Error: You must enter a genre!" << endl;
+        return 1; // 程序退出
+    }
+
     cout << "\nYou chose: " << genre << endl;
 
     if (genre == "pop") {
