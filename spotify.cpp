@@ -3,22 +3,27 @@
 using namespace std;
 
 int main() {
+    cout << "===== Spotify Recommendation Assistant =====" << endl;
     cout << "Welcome to Spotify Assistant!" << endl;
+
     string genre;
-    cout << "Enter your favorite music genre: ";
+    cout << "Enter your favorite music genre (pop/rock/jazz/kpop): ";
     getline(cin, genre);
 
-    cout << "You chose: " << genre << endl;
+    cout << "\nYou chose: " << genre << endl;
 
     if (genre == "pop") {
-        cout << "Recommended: 'Blinding Lights' by The Weeknd" << endl;
+        cout << "Recommended: 'Espresso' by Sabrina Carpenter" << endl;
     } else if (genre == "rock") {
-        cout << "Recommended: 'Bohemian Rhapsody' by Queen" << endl;
+        cout << "Recommended: 'Angry' by The Rolling Stones" << endl;
     } else if (genre == "jazz") {
-        cout << "Recommended: 'Take Five' by Dave Brubeck" << endl;
+        cout << "Recommended: 'Blue in Green' by Miles Davis" << endl;
+    } else if (genre == "kpop") {
+        cout << "Recommended: 'Supernova' by Aespa" << endl;
     } else {
         cout << "Sorry, no recommendation available for this genre." << endl;
     }
 
+    cout << "\nThank you for using Spotify Assistant!" << endl;
     return 0;
 }
